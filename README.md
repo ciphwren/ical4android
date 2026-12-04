@@ -1,5 +1,5 @@
 
-[![build status](https://github.com/nikossvnk/ical4android/actions/workflows/check.yml/badge.svg)](https://github.com/nikossvnk/ical4android/actions/workflows/check.yml)
+[![build status](https://github.com/ciphwren/ical4android/actions/workflows/check.yml/badge.svg)](https://github.com/ciphwren/ical4android/actions/workflows/check.yml)
 
 
 # ical4android
@@ -27,7 +27,7 @@ Discussion: https://forums.bitfire.at/category/18/libraries
 ## How to use
 
 This maintained fork is consumed as a source submodule by
-[`etesync-android`](https://github.com/nikossvnk/etesync-android). Include
+[`ciphwren-android`](https://github.com/ciphwren/ciphwren-android). Include
 `:ical4android` in your Gradle settings and use
 `implementation(project(":ical4android"))`. Repositories belong in the consuming
 project's settings (Google and Maven Central); no JitPack repository is required.
