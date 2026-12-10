@@ -32,16 +32,16 @@ class Ical4jTest {
     }
 
 
-    @Test(expected = AssertionError::class)
+    @Test
     fun testTemporalAmountAdapter_Months() {
-        // https://github.com/ical4j/ical4j/issues/419
+        // https://github.com/ical4j/ical4j/issues/419, fixed in ical4j 4.5.0
         // A month usually doesn't have 4 weeks = 4*7 days = 28 days (except February in non-leap years).
         assertNotEquals("P4W", TemporalAmountAdapter(Period.ofMonths(1)).toString())
     }
 
-    @Test(expected = AssertionError::class)
+    @Test
     fun testTemporalAmountAdapter_Year() {
-        // https://github.com/ical4j/ical4j/issues/419
+        // https://github.com/ical4j/ical4j/issues/419, fixed in ical4j 4.5.0
         // A year has 365 or 366 days, but never 52 weeks = 52*7 days = 364 days.
         assertNotEquals("P52W", TemporalAmountAdapter(Period.ofYears(1)).toString())
     }
