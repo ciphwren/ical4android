@@ -4,7 +4,7 @@ plugins {
     id("com.android.library")
 }
 
-val ical4jVersion = "4.5.0"
+val ical4jVersion = "4.5.1"
 
 android {
     namespace = "at.bitfire.ical4android"
@@ -72,7 +72,7 @@ dependencies {
     runtimeOnly("org.jspecify:jspecify:1.0.1")
     // ical4j logs with slf4j, ical4android uses java.util.logging
     implementation("org.slf4j:slf4j-jdk14:2.0.20")
-    implementation("androidx.core:core-ktx:1.19.1")
+    implementation("androidx.core:core-ktx:1.20.0")
 
     androidTestImplementation("androidx.test:core:1.7.0")
     androidTestImplementation("androidx.test:runner:1.7.0")
