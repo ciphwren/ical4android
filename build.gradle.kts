@@ -4,7 +4,7 @@ plugins {
     id("com.android.library")
 }
 
-val ical4jVersion = "4.5.1"
+val ical4jVersion = "4.5.2"
 
 android {
     namespace = "at.bitfire.ical4android"
