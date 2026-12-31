@@ -13,7 +13,7 @@ android {
     }
 
     defaultConfig {
-        minSdk = 23        // Android 6.0
+        minSdk = 26        // Android 8.0
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 

@@ -12,7 +12,6 @@ import android.content.ContentProviderClient
 import android.content.ContentValues
 import android.database.Cursor
 import android.database.DatabaseUtils
-import android.os.Build
 import java.lang.reflect.Modifier
 import java.util.*
 
@@ -57,11 +56,7 @@ object MiscUtils {
     object ContentProviderClientHelper {
 
         fun ContentProviderClient.closeCompat() {
-            @Suppress("DEPRECATION")
-            if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.N)
-                close()
-            else
-                release()
+            close()
         }
 
     }
