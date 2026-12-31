@@ -35,7 +35,7 @@ project's settings (Google and Maven Central); no JitPack repository is required
 ## Development and API migration
 
 Use JDK 25, the included Gradle 9.8.2 wrapper, and Android SDK Platform 37.0.
-The module uses AGP 9.5.0, built-in Kotlin 2.4.21, Java 17 bytecode, minSdk 23,
+The module uses AGP 9.5.0, built-in Kotlin 2.4.21, Java 17 bytecode, minSdk 26,
 and core-library desugaring.
 
 ```sh
